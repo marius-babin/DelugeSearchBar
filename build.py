@@ -14,6 +14,8 @@ SOURCE = Path(__file__).resolve().parent / 'src'
 
 METADATA = {
     'PKG-INFO': 'Metadata-Version: 1.0\nName: SearchBar\nVersion: %s\n'
+    'Author: marius-babin\n'
+    'Home-page: https://github.com/marius-babin/DelugeSearchBar\n'
     'License: GPL-3.0-or-later\n' % VERSION,
     'entry_points.txt': '[deluge.plugin.core]\n'
     'SearchBar = deluge_searchbar:CorePlugin\n\n'
